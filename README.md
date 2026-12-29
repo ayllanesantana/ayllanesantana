@@ -21,6 +21,12 @@
 ## 📂 Projects
 
 <!--PROJETOS:INICIO-->
+
+### 🎓 Academic Projects
+
+Projetos desenvolvidos ao longo da minha formação acadêmica, da graduação à pós-graduação.
+
+- [mini-CPU-verilog](https://github.com/ayllanesantana/mini-CPU-verilog): Mini CPU processadora de instruções implementada em Verilog para a placa FPGA DE2-115.
 <!--PROJETOS:FIM-->
 
 <p align="center">
