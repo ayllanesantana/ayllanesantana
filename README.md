@@ -29,8 +29,8 @@
 Projetos desenvolvidos ao longo da minha formação acadêmica.
 
 - [FPI-listas-2026.1](https://github.com/ayllanesantana/FPI-listas-2026.1): Listas de exercícios em C da disciplina de FPI (CIn/UFPE).
-- [mini-CPU-verilog](https://github.com/ayllanesantana/mini-CPU-verilog): Mini CPU processadora de instruções implementada em Verilog para a placa FPGA DE2-115.
-- [ULA](https://github.com/ayllanesantana/ULA): Unidade Lógica e Aritmética (ULA) de 5 bits com decodificador para display de 7 segmentos, em portas lógicas, para a DE2-115.
+- [mini-CPU-verilog](https://github.com/ayllanesantana/mini-CPU-verilog): Mini CPU em Verilog para a FPGA DE2-115.
+- [ULA](https://github.com/ayllanesantana/ULA): ULA de 5 bits em portas lógicas para a DE2-115.
 <!--PROJETOS:FIM-->
 
 <p align="center">
