@@ -24,7 +24,7 @@
 
 ### 🎓 Academic Projects
 
-Projetos desenvolvidos ao longo da minha formação acadêmica, da graduação à pós-graduação.
+Projetos desenvolvidos ao longo da minha formação acadêmica.
 
 - [mini-CPU-verilog](https://github.com/ayllanesantana/mini-CPU-verilog): Mini CPU processadora de instruções implementada em Verilog para a placa FPGA DE2-115.
 - [ULA](https://github.com/ayllanesantana/ULA): Unidade Lógica e Aritmética (ULA) de 5 bits com decodificador para display de 7 segmentos, em portas lógicas, para a DE2-115.
