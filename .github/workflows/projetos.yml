@@ -1,7 +1,9 @@
 name: Atualizar projetos
 on:
   schedule:
-    - cron: "0 6 * * *"
+    - cron: "17 * * * *"
+  push:
+    paths: [".github/workflows/projetos.yml"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -19,7 +21,7 @@ jobs:
             if [ -n "$itens" ]; then printf '\n### %s\n\n%s\n\n%s\n' "$2" "$3" "$itens"; fi
           }
           {
-            secao academic-projects "🎓 Academic Projects" "Projetos desenvolvidos ao longo da minha formação acadêmica, da graduação à pós-graduação."
+            secao academic-projects "🎓 Academic Projects" "Projetos desenvolvidos ao longo da minha formação acadêmica."
             secao personal-projects "💻 Personal Projects" "Projetos independentes para explorar ideias e aprimorar habilidades."
             secao research-competitive-projects "🔬 Research & Competitive Projects" "Pesquisa, ligas estudantis, competições e iniciativas colaborativas."
           } > /tmp/lista.md
