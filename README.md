@@ -18,6 +18,11 @@
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python">
 <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C">
 
+## 📂 Projects
+
+<!--PROJETOS:INICIO-->
+<!--PROJETOS:FIM-->
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ayllanesantana/ayllanesantana/output/snake-dark.svg">
