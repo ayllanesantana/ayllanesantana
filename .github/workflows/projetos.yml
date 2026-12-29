@@ -1,0 +1,32 @@
+name: Atualizar projetos
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "users/$GITHUB_REPOSITORY_OWNER/repos?per_page=100&sort=pushed" > /tmp/repos.json
+          secao() {
+            itens=$(jq -r --arg t "$1" '[.[] | select(.fork | not) | select(.topics | index($t))][:3][] | "- [\(.name)](\(.html_url)): \(.description // "")"' /tmp/repos.json)
+            if [ -n "$itens" ]; then printf '\n### %s\n\n%s\n\n%s\n' "$2" "$3" "$itens"; fi
+          }
+          {
+            secao academic-projects "🎓 Academic Projects" "Projetos desenvolvidos ao longo da minha formação acadêmica, da graduação à pós-graduação."
+            secao personal-projects "💻 Personal Projects" "Projetos independentes para explorar ideias e aprimorar habilidades."
+            secao research-competitive-projects "🔬 Research & Competitive Projects" "Pesquisa, ligas estudantis, competições e iniciativas colaborativas."
+          } > /tmp/lista.md
+          awk '/PROJETOS:FIM/ {pular=0}
+               !pular {print}
+               /PROJETOS:INICIO/ {while ((getline l < "/tmp/lista.md") > 0) print l; pular=1}' README.md > /tmp/README.md
+          cp /tmp/README.md README.md
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git diff --quiet || (git commit -am "Atualiza projetos" && git push)
